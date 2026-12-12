@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proud Sisters Group is a registered women's self-help group in Morulem, Turkana East, empowering women through savings, teamwork, community support and rental services.">
+  <meta name="keywords" content="Proud Sisters Group, women's group, Morulem, Turkana East, savings, tent rental, chair rental">
+  <meta name="author" content="Proud Sisters Group">
+  <meta name="theme-color" content="#142B4D">
+
+  <title>Proud Sisters Group | Together We Grow, Together We Empower</title>
+
+  <link rel="icon" type="image/png" href="images/logo%20(2).png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("psg-theme");
+      const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = savedTheme || preferredTheme;
+    } catch (error) {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Proud Sisters Group home">
+        <img src="images/logo%20(2).png" alt="Proud Sisters Group logo">
+        <span class="brand-name">Proud Sisters <strong>Group</strong></span>
+      </a>
+
+      <button class="menu-toggle" type="button" data-menu-toggle
+        aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="main-navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" data-nav-menu aria-label="Main navigation">
+        <a class="active" href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="activities.html">Activities</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-toggle" type="button" data-theme-toggle
+          aria-label="Switch colour theme" title="Switch colour theme">
+          <span data-theme-icon aria-hidden="true">◐</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="home-hero" style="background-image: url('images/home-hero.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="hero-eyebrow">25 Women. One Vision. Endless Possibilities.</p>
+        <h1>Together We Grow,<br><span>Together We Empower.</span></h1>
+        <p class="hero-description">
+          We are Proud Sisters Group, a community of women united by a shared
+          commitment to economic empowerment, sisterhood and positive community change.
+        </p>
+        <div class="hero-actions">
+          <a href="about.html" class="btn btn-primary">Discover Our Story</a>
+          <a href="contact.html" class="btn btn-light-outline">Get in Touch</a>
+        </div>
+        <p class="hero-location">Morulem, Lokori, Turkana East, Kenya</p>
+      </div>
+      <div class="hero-bottom-decoration"></div>
+    </section>
+
+    <!-- Group highlights -->
+    <section class="highlights-section" aria-label="Group highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <span class="highlight-number">25</span>
+          <span class="highlight-label">Women United</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-number">2024</span>
+          <span class="highlight-label">Established</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-number">1</span>
+          <span class="highlight-label">Shared Vision</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-number">∞</span>
+          <span class="highlight-label">Possibilities</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="section">
+      <div class="container about-home-grid">
+        <div class="about-home-image reveal">
+          <img src="images/about-us.jpg" alt="Members of Proud Sisters Group">
+          <div class="image-caption">
+            <strong>Stronger Together</strong>
+            <span>United in purpose and sisterhood</span>
+          </div>
+        </div>
+
+        <div class="about-home-content reveal">
+          <p class="section-eyebrow">Welcome to Proud Sisters Group</p>
+          <h2>United Women, Building a Stronger Community</h2>
+          <p>
+            Established on 10 October 2024, Proud Sisters Group is a registered
+            self-help group of 25 women based in Morulem, Lokori, Kochodin Ward,
+            Turkana East, Kenya.
+          </p>
+          <p>
+            Through collective savings, lending, income-generating activities
+            and community support, we work together to strengthen our livelihoods
+            and create opportunities for our members and community.
+          </p>
+          <a href="about.html" class="text-link">Learn more about us <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">What We Do</p>
+          <h2>Our Activities</h2>
+          <p>We work together to improve financial wellbeing, strengthen relationships and support our community.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="content-card reveal">
+            <img src="images/savings-and-lending.jpg" alt="Group savings and lending activity" loading="lazy">
+            <div class="card-body">
+              <h3>Savings and Lending</h3>
+              <p>Encouraging a culture of collective saving, responsible lending and financial discipline among members.</p>
+              <a href="activities.html" class="card-link">Explore activities →</a>
+            </div>
+          </article>
+
+          <article class="content-card reveal">
+            <img src="images/merry-go-round.jpg" alt="Women's merry-go-round activity" loading="lazy">
+            <div class="card-body">
+              <h3>Merry-Go-Round</h3>
+              <p>Supporting members through shared contributions, cooperation and mutual financial assistance.</p>
+              <a href="activities.html" class="card-link">Explore activities →</a>
+            </div>
+          </article>
+
+          <article class="content-card reveal">
+            <img src="images/income-generating.jpg" alt="Income-generating activities" loading="lazy">
+            <div class="card-body">
+              <h3>Income Generation</h3>
+              <p>Working towards sustainable income opportunities and greater economic independence.</p>
+              <a href="activities.html" class="card-link">Explore activities →</a>
+            </div>
+          </article>
+
+          <article class="content-card reveal">
+            <img src="images/elderly-support.jpg" alt="Community support for older people" loading="lazy">
+            <div class="card-body">
+              <h3>Elderly Support</h3>
+              <p>Showing compassion and solidarity by supporting elderly people in our community.</p>
+              <a href="activities.html" class="card-link">Explore activities →</a>
+            </div>
+          </article>
+
+          <article class="content-card reveal">
+            <img src="images/community-development.jpg" alt="Community development activity" loading="lazy">
+            <div class="card-body">
+              <h3>Community Development</h3>
+              <p>Contributing to positive change through unity, participation and shared responsibility.</p>
+              <a href="activities.html" class="card-link">Explore activities →</a>
+            </div>
+          </article>
+
+          <article class="content-card reveal">
+            <img src="images/elderly-support%201.jpg" alt="Community members supporting one another" loading="lazy">
+            <div class="card-body">
+              <h3>Community Solidarity</h3>
+              <p>Standing together and offering support to members and families during difficult times.</p>
+              <a href="activities.html" class="card-link">Explore activities →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rental services -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">Our Services</p>
+          <h2>Equipment Rental Services</h2>
+          <p>We offer event equipment rental services for celebrations, ceremonies, meetings and community gatherings.</p>
+        </div>
+
+        <div class="card-grid services-preview">
+          <article class="content-card reveal">
+            <img src="images/tent-rental.jpg" alt="Event tent available for rental" loading="lazy">
+            <div class="card-body">
+              <h3>Tent Rental</h3>
+              <p>Event tent rental for different occasions and gatherings.</p>
+              <a href="services.html" class="card-link">View rental services →</a>
+            </div>
+          </article>
+
+          <article class="content-card reveal">
+            <img src="images/chair-rental.jpg" alt="Chairs available for event rental" loading="lazy">
+            <div class="card-body">
+              <h3>Chair Rental</h3>
+              <p>Seating solutions for meetings, ceremonies and celebrations.</p>
+              <a href="services.html" class="card-link">View rental services →</a>
+            </div>
+          </article>
+
+          <article class="content-card reveal">
+            <img src="images/sound-system-rental.jpg" alt="Sound system equipment for events" loading="lazy">
+            <div class="card-body">
+              <h3>Sound System Rental</h3>
+              <p>Sound equipment for events, public gatherings and functions.</p>
+              <a href="services.html" class="card-link">View rental services →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="quotation-banner reveal">
+          <div>
+            <p class="section-eyebrow">Planning an Event?</p>
+            <h3>Let us help you prepare for your occasion.</h3>
+            <p>Contact us to ask about equipment, availability and rental quotations.</p>
+          </div>
+          <a class="btn btn-primary" href="https://wa.me/254740383673?text=Hello%20Proud%20Sisters%20Group%2C%20I%20would%20like%20to%20enquire%20about%20your%20rental%20services." target="_blank" rel="noopener noreferrer">Request a Quotation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section class="vision-section" style="background-image: url('images/community-development.jpg');">
+      <div class="vision-overlay"></div>
+      <div class="container vision-content reveal">
+        <p class="section-eyebrow">Our Vision</p>
+        <h2>Empowered Women. Stronger Families. Thriving Communities.</h2>
+        <p>
+          We envision a community where women are self-reliant, financially
+          empowered and actively involved in sustainable community development.
+        </p>
+        <a href="about.html" class="btn btn-light-outline">Our Mission and Values</a>
+      </div>
+    </section>
+
+    <!-- Gallery preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">Moments Together</p>
+          <h2>A Glimpse of Our Group</h2>
+          <p>Explore photographs that help tell the story of our activities and community.</p>
+        </div>
+
+        <div class="gallery-preview">
+          <a href="gallery.html" class="gallery-preview-item reveal">
+            <img src="images/gallery-01.jpg" alt="Proud Sisters Group photograph one" loading="lazy">
+          </a>
+          <a href="gallery.html" class="gallery-preview-item reveal">
+            <img src="images/gallery-02.jpg" alt="Proud Sisters Group photograph two" loading="lazy">
+          </a>
+          <a href="gallery.html" class="gallery-preview-item reveal">
+            <img src="images/gallery-03.jpg" alt="Proud Sisters Group photograph three" loading="lazy">
+          </a>
+        </div>
+        <div class="center-action">
+          <a href="gallery.html" class="btn btn-outline">View Our Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact call to action -->
+    <section class="contact-cta section-soft">
+      <div class="container contact-cta-inner reveal">
+        <div>
+          <p class="section-eyebrow">Connect With Us</p>
+          <h2>Let us grow and make a difference together.</h2>
+          <p>Reach out to Proud Sisters Group for enquiries, collaboration or rental services.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Contact Our Team</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="index.html">
+          <img src="images/logo%20(2).png" alt="Proud Sisters Group logo" loading="lazy">
+          <span class="brand-name">Proud Sisters <strong>Group</strong></span>
+        </a>
+        <p>Together We Grow, Together We Empower.</p>
+        <p>25 Women. One Vision. Endless Possibilities.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Our Services</h3>
+        <ul class="footer-links">
+          <li><a href="services.html">Tent Rental</a></li>
+          <li><a href="services.html">Chair Rental</a></li>
+          <li><a href="services.html">Sound System Rental</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Morulem, Lokori, Kochodin Ward, Turkana East, Kenya</p>
+        <p><strong>Fransiscar Jamani</strong><br>Chairlady</p>
+        <p><a href="tel:+254740383673">+254 740 383 673</a></p>
+        <p><strong>Vilma Chosa</strong><br>Secretary</p>
+        <p><a href="tel:+254745783461">+254 745 783 461</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span data-current-year>2026</span> Proud Sisters Group. All rights reserved.</p>
+        <p>Built with unity, purpose and sisterhood.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/254740383673?text=Hello%20Proud%20Sisters%20Group" target="_blank" rel="noopener noreferrer" aria-label="Chat with Proud Sisters Group on WhatsApp">
+    WhatsApp
+  </a>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+</body>
+</html>

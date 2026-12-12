@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore tent, chair and sound system rental services from Proud Sisters Group in Morulem, Turkana East, Kenya."
+    />
+    <meta name="theme-color" content="#142B4D" />
+
+    <title>Our Services | Proud Sisters Group</title>
+
+    <link rel="icon" type="image/png" href="images/logo%20(2).png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script>
+      try {
+        const savedTheme = localStorage.getItem("psg-theme");
+        const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)")
+          .matches
+          ? "dark"
+          : "light";
+        document.documentElement.dataset.theme = savedTheme || preferredTheme;
+      } catch (error) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Proud Sisters Group home"
+        >
+          <img src="images/logo%20(2).png" alt="Proud Sisters Group logo" />
+          <span class="brand-name">Proud Sisters <strong>Group</strong></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          data-menu-toggle
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav
+          class="main-nav"
+          id="main-navigation"
+          data-nav-menu
+          aria-label="Main navigation"
+        >
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="activities.html">Activities</a>
+          <a href="services.html" class="active" aria-current="page"
+            >Services</a
+          >
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="Switch colour theme"
+          >
+            <span data-theme-icon aria-hidden="true">◐</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- PAGE HERO -->
+      <section class="services-hero">
+        <div class="services-hero-overlay"></div>
+
+        <div class="container services-hero-content reveal">
+          <p class="hero-eyebrow">RELIABLE SUPPORT FOR YOUR OCCASIONS</p>
+
+          <h1>Our Rental Services</h1>
+
+          <p>
+            Practical event equipment solutions for celebrations, ceremonies,
+            meetings and community gatherings.
+          </p>
+
+          <div class="services-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Services</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTRODUCTION -->
+      <section class="section">
+        <div class="container services-intro reveal">
+          <p class="section-eyebrow">WHAT WE OFFER</p>
+
+          <h2>Making Your Events Easier</h2>
+
+          <p>
+            Proud Sisters Group provides event equipment rental services to
+            support different occasions in our community. Whether you are
+            organising a celebration, ceremony, meeting or gathering, you can
+            contact us to enquire about the equipment you need.
+          </p>
+
+          <p>
+            Our rental services include tents, chairs and sound systems. Contact
+            our team to discuss your requirements, rental arrangements and
+            availability.
+          </p>
+        </div>
+      </section>
+
+      <!-- MAIN SERVICES -->
+      <section class="section section-soft">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-eyebrow">OUR EQUIPMENT</p>
+            <h2>Explore Our Rental Services</h2>
+            <p>
+              Choose the equipment that suits your event and contact us for a
+              rental enquiry.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <!-- TENT RENTAL -->
+            <article class="service-card reveal">
+              <div class="service-card-image">
+                <img
+                  src="images/tent-rental.jpg"
+                  alt="Event tent available for rental"
+                  loading="lazy"
+                />
+                <span class="service-tag">01</span>
+              </div>
+
+              <div class="service-card-body">
+                <p class="service-category">EVENT SHELTER</p>
+
+                <h3>Tent Rental</h3>
+
+                <p>
+                  Provide shelter and create a comfortable event space for
+                  celebrations, ceremonies, meetings and community gatherings.
+                </p>
+
+                <ul class="service-features">
+                  <li>Event and celebration shelter</li>
+                  <li>Suitable for different occasions</li>
+                  <li>Availability confirmed on enquiry</li>
+                </ul>
+
+                <a
+                  class="service-enquiry"
+                  href="https://wa.me/254740383673?text=Hello%20Proud%20Sisters%20Group%2C%20I%20would%20like%20to%20enquire%20about%20tent%20rental."
+                >
+                  Enquire About Tents <span>→</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- CHAIR RENTAL -->
+            <article class="service-card reveal">
+              <div class="service-card-image">
+                <img
+                  src="images/chair-rental.jpg"
+                  alt="Event chairs available for rental"
+                  loading="lazy"
+                />
+                <span class="service-tag">02</span>
+              </div>
+
+              <div class="service-card-body">
+                <p class="service-category">EVENT SEATING</p>
+
+                <h3>Chair Rental</h3>
+
+                <p>
+                  Arrange seating for guests attending meetings, ceremonies,
+                  family celebrations and other organised events.
+                </p>
+
+                <ul class="service-features">
+                  <li>Seating for different gatherings</li>
+                  <li>Enquire about required quantities</li>
+                  <li>Availability confirmed on enquiry</li>
+                </ul>
+
+                <a
+                  class="service-enquiry"
+                  href="https://wa.me/254740383673?text=Hello%20Proud%20Sisters%20Group%2C%20I%20would%20like%20to%20enquire%20about%20chair%20rental."
+                >
+                  Enquire About Chairs <span>→</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- SOUND SYSTEM RENTAL -->
+            <article class="service-card reveal">
+              <div class="service-card-image">
+                <img
+                  src="images/sound-system-rental.jpg"
+                  alt="Sound system equipment available for rental"
+                  loading="lazy"
+                />
+                <span class="service-tag">03</span>
+              </div>
+
+              <div class="service-card-body">
+                <p class="service-category">EVENT AUDIO</p>
+
+                <h3>Sound System Rental</h3>
+
+                <p>
+                  Enquire about sound equipment for events, announcements,
+                  ceremonies, meetings and other public gatherings.
+                </p>
+
+                <ul class="service-features">
+                  <li>Sound support for events</li>
+                  <li>Suitable for organised gatherings</li>
+                  <li>Equipment details confirmed on enquiry</li>
+                </ul>
+
+                <a
+                  class="service-enquiry"
+                  href="https://wa.me/254740383673?text=Hello%20Proud%20Sisters%20Group%2C%20I%20would%20like%20to%20enquire%20about%20sound%20system%20rental."
+                >
+                  Enquire About Sound <span>→</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EVENTS WE SUPPORT -->
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-eyebrow">OCCASIONS</p>
+            <h2>Equipment for Different Occasions</h2>
+            <p>
+              Our rental equipment can support a variety of events and
+              gatherings.
+            </p>
+          </div>
+
+          <div class="occasion-grid">
+            <article class="occasion-card reveal">
+              <span class="occasion-icon">💍</span>
+              <h3>Weddings and Celebrations</h3>
+              <p>
+                Equipment enquiries for weddings, family celebrations and
+                special occasions.
+              </p>
+            </article>
+
+            <article class="occasion-card reveal">
+              <span class="occasion-icon">🤝</span>
+              <h3>Meetings and Workshops</h3>
+              <p>
+                Event equipment enquiries for meetings, workshops and organised
+                gatherings.
+              </p>
+            </article>
+
+            <article class="occasion-card reveal">
+              <span class="occasion-icon">🎓</span>
+              <h3>Community Ceremonies</h3>
+              <p>
+                Rental enquiries for community functions, ceremonies and
+                celebrations.
+              </p>
+            </article>
+
+            <article class="occasion-card reveal">
+              <span class="occasion-icon">🎉</span>
+              <h3>Social Events</h3>
+              <p>
+                Equipment enquiries for parties, family events and other social
+                occasions.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW TO BOOK -->
+      <section class="section section-soft">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-eyebrow">SIMPLE ENQUIRY PROCESS</p>
+            <h2>How to Request Our Services</h2>
+            <p>
+              Contact our team with your event details so we can discuss your
+              equipment requirements.
+            </p>
+          </div>
+
+          <div class="booking-steps">
+            <article class="booking-step reveal">
+              <span class="booking-step-number">01</span>
+              <h3>Choose Your Equipment</h3>
+              <p>
+                Decide whether you need tents, chairs, sound systems or a
+                combination.
+              </p>
+            </article>
+
+            <article class="booking-step reveal">
+              <span class="booking-step-number">02</span>
+              <h3>Contact Our Team</h3>
+              <p>
+                Send us your event date, location and required equipment
+                quantities.
+              </p>
+            </article>
+
+            <article class="booking-step reveal">
+              <span class="booking-step-number">03</span>
+              <h3>Confirm Availability</h3>
+              <p>
+                Our team can discuss equipment availability, rental arrangements
+                and pricing.
+              </p>
+            </article>
+
+            <article class="booking-step reveal">
+              <span class="booking-step-number">04</span>
+              <h3>Finalise Your Booking</h3>
+              <p>
+                Agree on the rental details and confirmation directly with our
+                team.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHATSAPP CTA -->
+      <section class="services-cta">
+        <div class="container services-cta-inner reveal">
+          <div>
+            <p class="section-eyebrow">READY TO MAKE AN ENQUIRY?</p>
+
+            <h2>Let's Help You Prepare for Your Event.</h2>
+
+            <p>
+              Tell us what equipment you need and when your event will take
+              place. Our team will assist with your enquiry.
+            </p>
+          </div>
+
+          <a
+            class="btn btn-light"
+            href="https://wa.me/254740383673?text=Hello%20Proud%20Sisters%20Group%2C%20I%20would%20like%20to%20make%20a%20rental%20enquiry."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Contact Us on WhatsApp
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-logo" href="index.html">
+            <img
+              src="images/logo%20(2).png"
+              alt="Proud Sisters Group logo"
+              loading="lazy"
+            />
+            <span class="brand-name">Proud Sisters <strong>Group</strong></span>
+          </a>
+
+          <p>Together We Grow, Together We Empower.</p>
+          <p>25 Women. One Vision. Endless Possibilities.</p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Tent Rental</a></li>
+            <li><a href="services.html">Chair Rental</a></li>
+            <li><a href="services.html">Sound System Rental</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+
+          <p>Morulem, Lokori, Kochodin Ward, Turkana East, Kenya.</p>
+
+          <p>
+            <strong>Fransiscar Jamani</strong><br />
+            Chairlady
+          </p>
+          <p><a href="tel:+254740383673">+254 740 383 673</a></p>
+
+          <p>
+            <strong>Vilma Chosa</strong><br />
+            Secretary
+          </p>
+          <p><a href="tel:+254745783461">+254 745 783 461</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>
+            &copy; <span data-current-year>2026</span>
+            Proud Sisters Group. All rights reserved.
+          </p>
+          <p>Built with unity, purpose and sisterhood.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/254740383673?text=Hello%20Proud%20Sisters%20Group"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Proud Sisters Group on WhatsApp"
+    >
+      WhatsApp
+    </a>
+
+    <!-- BACK TO TOP -->
+    <button
+      class="back-to-top"
+      type="button"
+      data-back-to-top
+      aria-label="Back to top"
+    >
+      ↑
+    </button>
+  </body>
+</html>

@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore photographs of Proud Sisters Group, our members, activities and community work in Turkana East, Kenya."
+    />
+    <meta name="theme-color" content="#142B4D" />
+
+    <title>Our Gallery | Proud Sisters Group</title>
+
+    <link rel="icon" type="image/png" href="images/logo%20(2).png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script>
+      try {
+        const savedTheme = localStorage.getItem("psg-theme");
+        const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)")
+          .matches
+          ? "dark"
+          : "light";
+        document.documentElement.dataset.theme = savedTheme || preferredTheme;
+      } catch (error) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Proud Sisters Group home"
+        >
+          <img src="images/logo%20(2).png" alt="Proud Sisters Group logo" />
+          <span class="brand-name">Proud Sisters <strong>Group</strong></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          data-menu-toggle
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav
+          class="main-nav"
+          id="main-navigation"
+          data-nav-menu
+          aria-label="Main navigation"
+        >
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="activities.html">Activities</a>
+          <a href="services.html">Services</a>
+          <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+          <a href="contact.html">Contact</a>
+
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="Switch colour theme"
+          >
+            <span data-theme-icon aria-hidden="true">◐</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- GALLERY HERO -->
+      <section class="gallery-page-hero">
+        <div class="gallery-page-hero-overlay"></div>
+
+        <div class="container gallery-page-hero-content reveal">
+          <p class="hero-eyebrow">OUR MEMORIES • OUR JOURNEY • OUR IMPACT</p>
+
+          <h1>Our Photo Gallery</h1>
+
+          <p>
+            A glimpse into our journey as women working together, supporting one
+            another and contributing to our community.
+          </p>
+
+          <div class="gallery-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Gallery</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTRODUCTION -->
+      <section class="section">
+        <div class="container gallery-intro reveal">
+          <p class="section-eyebrow">OUR STORY IN PICTURES</p>
+
+          <h2>Every Picture Tells a Story</h2>
+
+          <p>
+            Our photographs capture moments from our group activities, shared
+            experiences and community engagement. They reflect the spirit of
+            togetherness behind Proud Sisters Group.
+          </p>
+        </div>
+      </section>
+
+      <!-- MAIN PHOTO GALLERY -->
+      <section class="section section-soft">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-eyebrow">PHOTO COLLECTION</p>
+            <h2>Moments Worth Sharing</h2>
+            <p>
+              Explore photographs from our group and the activities that form
+              part of our journey.
+            </p>
+          </div>
+
+          <div class="gallery-page-grid">
+            <figure class="gallery-photo gallery-photo-tall reveal">
+              <img
+                src="images/gallery-01.jpg"
+                alt="Proud Sisters Group photograph one"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>01</span>
+                <strong>Our Group</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/gallery-02.jpg"
+                alt="Proud Sisters Group photograph two"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>02</span>
+                <strong>Shared Moments</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/gallery-03.jpg"
+                alt="Proud Sisters Group photograph three"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>03</span>
+                <strong>Our Journey</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/gallery-04.jpg"
+                alt="Proud Sisters Group photograph four"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>04</span>
+                <strong>Working Together</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo gallery-photo-wide reveal">
+              <img
+                src="images/gallery-05.jpg"
+                alt="Proud Sisters Group photograph five"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>05</span>
+                <strong>Together We Grow</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACTIVITIES PHOTOGRAPHS -->
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-eyebrow">OUR ACTIVITIES</p>
+            <h2>Work, Unity and Community</h2>
+            <p>
+              Photographs representing some of the activities and community
+              efforts associated with our group.
+            </p>
+          </div>
+
+          <div class="gallery-page-grid gallery-activities-grid">
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/about-us.jpg"
+                alt="Proud Sisters Group members"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>06</span>
+                <strong>About Our Group</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/savings-and-lending.jpg"
+                alt="Savings and lending activity"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>07</span>
+                <strong>Savings and Lending</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/merry-go-round.jpg"
+                alt="Merry-go-round activity"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>08</span>
+                <strong>Merry-Go-Round</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/income-generating.jpg"
+                alt="Income-generating activity"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>09</span>
+                <strong>Income Generation</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/community-development.jpg"
+                alt="Community development activity"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>10</span>
+                <strong>Community Development</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/elderly-support.jpg"
+                alt="Elderly support activity"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>11</span>
+                <strong>Elderly Support</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/elderly-support%201.jpg"
+                alt="Additional photograph of elderly support"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>12</span>
+                <strong>Our Instruments</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-photo reveal">
+              <img
+                src="images/income-generating%201.jpg"
+                alt="Additional photograph of income-generating activities"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>13</span>
+                <strong>Building Livelihoods</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLOSING MESSAGE -->
+      <section class="gallery-page-cta">
+        <div class="container gallery-page-cta-inner reveal">
+          <p class="section-eyebrow">OUR VISION, OUR FUTURE</p>
+
+          <h2>Our Journey Continues</h2>
+
+          <p>
+            Every shared effort is part of a bigger journey. We remain committed
+            to growing together and empowering one another.
+          </p>
+
+          <div class="hero-actions">
+            <a href="about.html" class="btn btn-light">Discover Our Story</a>
+            <a href="contact.html" class="btn btn-outline-light"
+              >Get in Touch</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-logo" href="index.html">
+            <img
+              src="images/logo%20(2).png"
+              alt="Proud Sisters Group logo"
+              loading="lazy"
+            />
+            <span class="brand-name">Proud Sisters <strong>Group</strong></span>
+          </a>
+
+          <p>Together We Grow, Together We Empower.</p>
+          <p>25 Women. One Vision. Endless Possibilities.</p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Tent Rental</a></li>
+            <li><a href="services.html">Chair Rental</a></li>
+            <li><a href="services.html">Sound System Rental</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+
+          <p>Morulem, Lokori, Kochodin Ward, Turkana East, Kenya.</p>
+
+          <p>
+            <strong>Fransiscar Jamani</strong><br />
+            Chairlady
+          </p>
+          <p><a href="tel:+254740383673">+254 740 383 673</a></p>
+
+          <p>
+            <strong>Vilma Chosa</strong><br />
+            Secretary
+          </p>
+          <p><a href="tel:+254745783461">+254 745 783 461</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>
+            &copy; <span data-current-year>2026</span>
+            Proud Sisters Group. All rights reserved.
+          </p>
+          <p>Built with unity, purpose and sisterhood.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WHATSAPP -->
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/254740383673?text=Hello%20Proud%20Sisters%20Group"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Proud Sisters Group on WhatsApp"
+    >
+      WhatsApp
+    </a>
+
+    <!-- BACK TO TOP -->
+    <button
+      class="back-to-top"
+      type="button"
+      data-back-to-top
+      aria-label="Back to top"
+    >
+      ↑
+    </button>
+  </body>
+</html>
